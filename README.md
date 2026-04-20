@@ -1,69 +1,29 @@
 # 📚 Nodex
 
-Nodex is a modern, beautifully designed study companion and productivity dashboard built with React. It provides students with a powerful suite of tools including subject tracking, detailed task management, progress analytics, adaptive revision lists, and a built-in AI tutor powered by Groq's blazing-fast inference API.
+**Nodex** is a comprehensive, AI-powered study companion and productivity dashboard designed specifically to help students manage their academic curriculum, track deep analytics, and master their subjects. 
 
-## ✨ Features
+Built as a modern React web application, Nodex replaces scattered to-do lists and fragmented notes with a centralized, intelligent hub. At its core, Nodex bridges the gap between static task management and dynamic learning by featuring an embedded AI Tutor that actively helps students debug concepts, brainstorm ideas, or explain complex topics right where they track their study goals.
 
-- **📊 Comprehensive Dashboard:** Get a bird's-eye view of your study schedule, progress, and pending tasks.
-- **📚 Subject & Task Management:** Organize your curriculum meticulously down to individual chapters and topics.
-- **🔄 Revision Tracking:** Never forget past material with integrated revision tracking workflows.
-- **📈 Live Analytics:** Visualize your study habits and progress using beautiful, responsive charts.
-- **🤖 Built-in AI Tutor:** Leverage the heavily optimized Llama-3 model natively inside your app via the Groq API for instant, low-latency study assistance.
+## ✨ Core Capabilities
+
+- **📊 Intelligent Dashboard:** A centralized control center providing a bird's-eye view of your study schedule, daily completion rates, and pending high-priority tasks.
+- **📚 Curated Subject Management:** Organize your entire curriculum meticulously down to individual chapters, modules, and sub-topics.
+- **🔄 Algorithmic Revision Tracking:** Adaptive revision tracking workflows ensure you never forget past material by logging what needs to be reviewed.
+- **📈 Visual Analytics:** Render beautiful, responsive charts that visualize your study habits, chapter completion speeds, and overall progress.
+- **🤖 Embedded AI Tutor:** Leverage heavily optimized semantic models natively inside your app for instant, low-latency study assistance without ever needing to open a new tab.
 
 ## 🛠️ Tech Stack
 
-- **Framework:** React 19 + Vite
-- **Styling:** Tailwind CSS v4
-- **Routing:** React Router v7
-- **Icons & UI:** Lucide React, Recharts, React Toastify
-- **AI Integration:** Groq API + Axios
+- **Frontend Framework:** React 19 + Vite
+- **Styling Architecture:** Tailwind CSS v4
+- **Client Routing:** React Router v7
+- **Data Visualization & UI:** Recharts, Lucide React, React Toastify
+- **AI Integration:** Groq Inference API + Axios
 
-## 🚀 Getting Started
-
-### Prerequisites
-Make sure you have Node.js initialized.
-
-### Installation & Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/RanojjoyC/Nodex.git
-   cd Nodex
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Configure Environment Variables:**
-   Nodex handles AI features seamlessly but requires a Groq API key for inference. Create a local `.env` file in the root directory and add your key:
-   ```env
-   VITE_GROQ_API_KEY="your_groq_api_key_here"
-   ```
-
-4. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-
-5. Open your browser and navigate to the localhost link provided in your terminal (usually `http://localhost:5173`).
-
-## 📁 Project Structure
-
-```text
-src/
-├── assets/         # Static global assets
-├── components/     # Reusable UI components (Cards, Charts, Search)
-├── context/        # Global React Context providers for state
-├── hooks/          # Custom operational hooks (Progress, Tasks, Subjects)
-├── pages/          # Primary route views (Dashboard, Revision, AI Tools, etc.)
-├── services/       # External service utilities (e.g., aiService.js)
-└── utils/          # General helper operations
-```
+---
 
 ## 🤝 Contributing
-Contributions, issues, and feature requests are welcome!
+Contributions, issues, and feature requests are always welcome to help logically expand the academic tools available in Nodex!
 
 ## 📄 License
-This project is currently unlicensed.
+This project is currently open for personal and academic use.
